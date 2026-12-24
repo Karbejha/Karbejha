@@ -49,44 +49,58 @@ Full-Stack Developer with **6+ years of experience** building scalable, producti
 
 <br/>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--  Animated slice divider                                        -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0e75b6&height=3&section=header" width="100%"/>
+> **Currently building:** Maritime Ports Authority Information System (MPAIS) — vessel traffic, port operations, and maritime compliance.
 
-## 🔨 Currently Building
+## 🚀 Selected Projects
 
-> **MPAIS** — A government-grade maritime port management platform for Latakia Port.
-> Real-time AIS vessel tracking · Port fee engine · Pratique clearance workflows · NIST security architecture.
->
-> `Next.js` `Express.js` `PostgreSQL` `Socket.IO` `TypeScript` `Docker`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://portfolio-mohamad-karbejhas-projects.vercel.app/projects/mpais/"><img src="https://raw.githubusercontent.com/Karbejha/portfolio/main/public/images/projects/mpais/3-weather.png" alt="MPAIS maritime weather interface" width="100%"/></a>
+      <h3>MPAIS</h3>
+      <p><strong>Maritime Ports Authority Information System</strong></p>
+      <p>Vessel traffic tracking, port workflows, secure APIs, reporting and audit trails in a TypeScript monorepo.</p>
+      <p><code>Next.js</code> <code>Express.js</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Docker</code></p>
+      <a href="https://portfolio-mohamad-karbejhas-projects.vercel.app/projects/mpais/"><strong>Explore case study →</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://portfolio-mohamad-karbejhas-projects.vercel.app/projects/ea400/"><img src="https://raw.githubusercontent.com/Karbejha/portfolio/main/public/images/projects/ea400/1-overview.png" alt="EA400 Converter hydrographic data processing overview" width="100%"/></a>
+      <h3>EA400 Converter</h3>
+      <p><strong>Hydrographic Data &amp; Bathymetric Modeling</strong></p>
+      <p>Binary sonar data parsing, temporal GPS synchronization, seafloor surface interpolation and offline map visualization.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>NumPy</code> <code>SciPy</code> <code>MapLibre GL</code></p>
+      <a href="https://portfolio-mohamad-karbejhas-projects.vercel.app/projects/ea400/"><strong>Explore case study →</strong></a> · <a href="https://github.com/Karbejha/kongsberg-ea400-converter">Source</a>
+    </td>
+  </tr>
+</table>
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0e75b6&height=3&section=header" width="100%"/>
+| Other selected work | Focus | Stack |
+| --- | --- | --- |
+| [Bridge MENA](https://bmms-landing.vercel.app) | UAE &amp; Saudi market-entry platform, dynamic service catalog, cost calculator | Next.js · NestJS · TypeScript · PostgreSQL |
+| [FlowHR](https://flowhr.karbejha.me) | HR workflows, employee records, leave and attendance, role-based access | Next.js · Express.js · MongoDB · TypeScript |
 
-<br/>
+<p align="center"><a href="https://portfolio-mohamad-karbejhas-projects.vercel.app/"><strong>View the full portfolio and project case studies →</strong></a></p>
 
-## 🚀 Featured Projects
+## 🧩 How I Design Systems
 
-### 🛳️ MPAIS — Maritime Port Management System
-A government-grade port management platform for Latakia Port, built as a Next.js + Express.js + PostgreSQL monorepo. Features real-time AIS vessel tracking via WebSocket (aisstream.io), port fee calculation across six fee types, Pratique clearance workflows, and a full NIST-based security architecture.
+From an accessible frontend and typed API to modular business logic, data persistence, async processing, and reproducible deployments.
 
-`Next.js` `Express.js` `PostgreSQL` `Socket.IO` `TypeScript` `Docker`
+```mermaid
+flowchart TD
+    UI["Next.js / React"]
+    API["Typed API · REST / WebSocket"]
+    SERVICE["Domain services · auth · validation"]
+    DB[("PostgreSQL")]
+    JOB["Async jobs / Redis"]
+    CI["Docker · CI/CD"]
+    UI --> API --> SERVICE
+    SERVICE --> DB
+    SERVICE --> JOB
+    CI -.-> UI
+    CI -.-> API
+```
 
----
-
-### 📊 Bridge MENA — Analytics Dashboard
-A full-stack analytics dashboard built with Next.js 16, NestJS, RabbitMQ, and Firebase. Features real-time data pipelines, role-based access control, and event-driven microservice communication.
-
-`Next.js 16` `NestJS` `RabbitMQ` `Firebase` `TypeScript`
-
----
-
-### 👥 FlowHR — Human Resources Platform
-An HR management system with employee lifecycle management, leave tracking, and payroll modules. Built with Next.js and MongoDB, with a comprehensive JWT-based auth layer.
-
-`Next.js` `MongoDB` `JWT` `TypeScript`
-
-<br/>
+<sub>Representative engineering pattern, not a diagram of any private production network.</sub>
 
 ## 🛠️ Tech Stack
 
@@ -107,6 +121,17 @@ An HR management system with employee lifecycle management, leave tracking, and 
 
 <br/>
 
+## 📈 GitHub Stats
+
+<p align="center">
+  <img src="profile/stats.svg" alt="GitHub statistics" height="170"/>
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Karbejha&amp;theme=radical&amp;hide_border=true" alt="GitHub Contribution Streak" height="170"/>
+</p>
+
+<p align="center">
+  <img src="profile/top-langs.svg" alt="Most used languages" height="150"/>
+</p>
+
 ## 🏆 GitHub Trophies
 
 <p align="center">
@@ -115,31 +140,47 @@ An HR management system with employee lifecycle management, leave tracking, and 
 
 <br/>
 
-## 📈 GitHub Stats
+## 🌆 3D Contribution Skyline
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Karbejha&show_icons=true&theme=radical&hide_border=true" height="170"/>
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Karbejha&amp;theme=radical&amp;hide_border=true" alt="GitHub Contribution Streak" height="170"/>
+  <img src="profile/contributions-3d.svg" width="100%" alt="Isometric view of the GitHub contribution calendar"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karbejha&layout=compact&theme=radical&hide_border=true" height="150"/>
-</p>
+<details>
+<summary><strong>📊 Advanced contribution metrics</strong></summary>
 
 <br/>
 
-## 🌐 Activity Graph
+<p align="center">
+  <img src="profile/engineering-metrics.svg" width="100%" alt="Contribution counts, active days, streak, and weekday distribution"/>
+</p>
+
+</details>
+
+<details>
+<summary><strong>🕒 Latest public GitHub activity</strong></summary>
+
+<br/>
+
+<p align="center">
+  <img src="profile/latest-public-activity.svg" width="100%" alt="Latest public activity across GitHub repositories"/>
+</p>
+
+<p align="center"><a href="https://github.com/Karbejha">View GitHub profile and activity →</a></p>
+
+</details>
+
+<details>
+<summary><strong>🌐 Activity Graph, 🐍 Contribution Snake &amp; 💬 Dev Quote</strong></summary>
+
+### 🌐 Activity Graph
 
 <p align="center">
   <img src="https://grag.rodriaum.com/graph?username=Karbejha&amp;theme=react-dark&amp;hide_border=true&amp;area=true" alt="GitHub Activity Graph" />
 </p>
 
-<br/>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--  ANIMATION 4: Contribution snake (light + dark mode aware)     -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-## 🐍 Contribution Snake
+### 🐍 Contribution Snake
 
 <p align="center">
   <picture>
@@ -149,16 +190,17 @@ An HR management system with employee lifecycle management, leave tracking, and 
   </picture>
 </p>
 
-<br/>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--  ANIMATION 5: Rotating animated programming quote              -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-## 💬 Dev Quote
+### 💬 Dev Quote
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Developer quote" />
 </p>
+
+
+</details>
+
+<sub>The skyline, engineering metrics and latest public activity are generated inside this repository by GitHub Actions.</sub>
 
 <br/>
 
