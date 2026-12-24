@@ -110,7 +110,7 @@ An HR management system with employee lifecycle management, leave tracking, and 
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Karbejha&theme=radical&no-frame=true&margin-w=8&row=1&column=7" />
+  <img src="https://github-trophies.vercel.app/?username=Karbejha&amp;theme=radical&amp;no-frame=true&amp;margin-w=8&amp;row=1&amp;column=7&amp;title=Repositories,Commits,PullRequest,Issues,Stars,Followers,MultiLanguage" alt="GitHub Trophies" />
 </p>
 
 <br/>
@@ -119,7 +119,7 @@ An HR management system with employee lifecycle management, leave tracking, and 
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Karbejha&show_icons=true&theme=radical&hide_border=true" height="170"/>
-  <img src="https://streak-stats.demolab.com/?user=Karbejha&theme=radical&hide_border=true" height="170"/>
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Karbejha&amp;theme=radical&amp;hide_border=true" alt="GitHub Contribution Streak" height="170"/>
 </p>
 
 <p align="center">
