@@ -86,10 +86,10 @@ Full-Stack Developer with **6+ years of experience** building scalable, producti
 From an accessible frontend and typed API to modular business logic, data persistence, async processing, and reproducible deployments.
 
 ```mermaid
-flowchart TD
+flowchart LR
     UI["Next.js / React"]
     API["Typed API · REST / WebSocket"]
-    SERVICE["Domain services · auth · validation"]
+    SERVICE["Domain services"]
     DB[("PostgreSQL")]
     JOB["Async jobs / Redis"]
     CI["Docker · CI/CD"]

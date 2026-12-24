@@ -7,7 +7,6 @@ on:
   push:
     branches:
       - main
-      - profile/premium-upgrade
     paths:
       - .github/workflows/profile-insights.yml
       - scripts/update-profile-insights.py
