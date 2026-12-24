@@ -131,7 +131,7 @@ An HR management system with employee lifecycle management, leave tracking, and 
 ## 🌐 Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Karbejha&theme=react-dark&hide_border=true&area=true" />
+  <img src="https://grag.rodriaum.com/graph?username=Karbejha&amp;theme=react-dark&amp;hide_border=true&amp;area=true" alt="GitHub Activity Graph" />
 </p>
 
 <br/>
